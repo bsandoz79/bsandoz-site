@@ -163,3 +163,4 @@ Types de tests :
 | 141 | [Sites fictifs dans les réalisations : couvreur, avocat, architecte](141-feature-realisations-sites-fictifs.md) | `feature/realisations-sites-fictifs` | 2026-11-28 |
 | 142 | [Lien vers le site fictif du couvreur](142-chore-lien-couvreur.md) | `chore/lien-couvreur` | 2026-11-28 |
 | 143 | [Captures du couvreur avec le toit propre](143-fix-captures-couvreur.md) | `fix/captures-couvreur` | 2026-11-28 |
+| 144 | [Captures du couvreur après sa refonte](144-chore-couvreur-refonte.md) | `chore/couvreur-refonte` | 2026-11-28 |
