@@ -32,5 +32,5 @@ Lancer : `npm run test -w front`, `npm run lint`, `npm run build`
 - `front/src/assets/realisations/couvreur/`, `avocat/`, `architecte/`
 
 ## Reste ouvert
-- Ajouter le lien « Voir le site fictif » du couvreur (https://couvreur.demo.bsandoz.fr) dès que le sous-domaine est créé et le site envoyé.
+- ~~Lien du couvreur~~ : fait dans la fiche 142.
 - Chaque nouveau site fictif : une fiche de plus ici, avec `exemple: true`.
