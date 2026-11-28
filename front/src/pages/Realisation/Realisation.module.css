@@ -40,6 +40,15 @@
   font-size: var(--text-lg);
 }
 
+/* Site d'une entreprise fictive : signalé sous le résumé. */
+.fictif {
+  max-width: 40rem;
+  padding: var(--space-2) var(--space-3);
+  border-left: 3px solid var(--color-rose);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
 .meta {
   display: flex;
   flex-wrap: wrap;

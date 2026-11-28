@@ -10,6 +10,7 @@ export const secteurs = [
   { value: 'artisans', label: 'Artisans et services' },
   { value: 'commerce', label: 'Commerce et restauration' },
   { value: 'entreprises', label: 'Entreprises' },
+  { value: 'liberales', label: 'Professions libérales' },
   { value: 'photographes', label: 'Photographes' },
   { value: 'perso', label: 'Projets personnels' },
 ] as const;
@@ -21,6 +22,9 @@ export const secteurDe: Record<string, Exclude<Secteur, 'tous'>> = {
   crocs: 'commerce',
   'christophe-poix-moto': 'artisans',
   'demo-detailing': 'artisans',
+  couvreur: 'artisans',
+  avocat: 'liberales',
+  architecte: 'liberales',
   cadeaux: 'perso',
   choptonchargeur: 'perso',
   ordv: 'perso',

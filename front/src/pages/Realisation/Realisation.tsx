@@ -36,6 +36,7 @@ export function Realisation() {
             {realisation.titre}
           </h1>
           <p className={styles.resume}>{realisation.resume}</p>
+          {realisation.exemple && <p className={styles.fictif}>{t.fictif}</p>}
           <div className={styles.meta}>
             <span className={styles.pastille}>{realisation.annee}</span>
             {realisation.technos.map((techno) => (
