@@ -110,14 +110,17 @@ describe('Page Réalisations', () => {
     expect(screen.getByRole('article', { name: /Carte par QR code/ })).toBeInTheDocument();
   });
 
-  it('les sites fictifs sont signalés sur leur page, avec un lien vers le site quand il est en ligne', () => {
+  it('les sites fictifs sont signalés sur leur page, avec un lien vers le site', () => {
     for (const id of ['couvreur', 'avocat', 'architecte']) {
       const { unmount } = afficher(`/realisations/${id}`);
       expect(screen.getByText(/Site fictif : cette entreprise n’existe pas/)).toBeInTheDocument();
       unmount();
     }
-    afficher('/realisations/avocat');
-    expect(screen.getByRole('link', { name: /Voir le site fictif/ })).toHaveAttribute('href', 'https://avocat.demo.bsandoz.fr');
+    for (const id of ['couvreur', 'avocat', 'architecte']) {
+      const { unmount } = afficher(`/realisations/${id}`);
+      expect(screen.getByRole('link', { name: /Voir le site fictif/ })).toHaveAttribute('href', `https://${id}.demo.bsandoz.fr`);
+      unmount();
+    }
   });
 
   it('une vraie réalisation n’est pas signalée comme fictive', () => {

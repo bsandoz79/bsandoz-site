@@ -299,6 +299,7 @@ export const realisations: Realisation[] = [
       'Barre « Appeler / Devis gratuit » toujours visible sur téléphone',
     ],
     technos: ['React', 'TypeScript', 'Vite', 'CSS Modules'],
+    demo: { label: 'Voir le site fictif', url: 'https://couvreur.demo.bsandoz.fr' },
   },
   {
     id: 'avocat',
