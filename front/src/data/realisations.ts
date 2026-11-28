@@ -31,6 +31,24 @@ import detailingPro from '../assets/realisations/demo-detailing/pro.webp';
 import detailingProfessionnels from '../assets/realisations/demo-detailing/professionnels.webp';
 import detailingReservation from '../assets/realisations/demo-detailing/reservation.webp';
 import detailingZone from '../assets/realisations/demo-detailing/zone.webp';
+import avocatAccueil from '../assets/realisations/avocat/accueil.webp';
+import avocatGardeAVue from '../assets/realisations/avocat/garde-a-vue.webp';
+import avocatDomaines from '../assets/realisations/avocat/domaines.webp';
+import avocatProcedure from '../assets/realisations/avocat/procedure.webp';
+import avocatJuridictions from '../assets/realisations/avocat/juridictions.webp';
+import avocatHonoraires from '../assets/realisations/avocat/honoraires.webp';
+import architecteAccueil from '../assets/realisations/architecte/accueil.webp';
+import architecteAccueilVedettes from '../assets/realisations/architecte/accueil-vedettes.webp';
+import architecteProjets from '../assets/realisations/architecte/projets.webp';
+import architecteProjet from '../assets/realisations/architecte/projet.webp';
+import architecteProjetGalerie from '../assets/realisations/architecte/projet-galerie.webp';
+import architecteExpertises from '../assets/realisations/architecte/expertises.webp';
+import couvreurAccueil from '../assets/realisations/couvreur/accueil.webp';
+import couvreurNettoyage from '../assets/realisations/couvreur/nettoyage.webp';
+import couvreurAvantApres from '../assets/realisations/couvreur/avant-apres.webp';
+import couvreurServices from '../assets/realisations/couvreur/services.webp';
+import couvreurNeufAncien from '../assets/realisations/couvreur/neuf-ancien.webp';
+import couvreurDevis from '../assets/realisations/couvreur/devis.webp';
 import poixAccueil from '../assets/realisations/christophe-poix-moto/accueil.webp';
 import poixContact from '../assets/realisations/christophe-poix-moto/contact.webp';
 import poixGalerie from '../assets/realisations/christophe-poix-moto/galerie.webp';
@@ -90,6 +108,8 @@ export type Realisation = {
   technos: string[];
   /** Site ou démo en ligne. */
   demo?: { label: string; url: string };
+  /** Site d'une entreprise fictive, fait pour montrer un métier : marqué « Exemple » et signalé sur sa page. */
+  exemple?: boolean;
 };
 
 /** Textes des pages Réalisations (liste et projet). */
@@ -103,6 +123,7 @@ export const pageRealisations = {
   fonctionnalites: 'Ce que fait le site',
   technos: 'Technologies',
   captures: 'Captures',
+  fictif: 'Site fictif : cette entreprise n’existe pas. Je l’ai imaginée pour montrer ce que je peux réaliser pour ce métier.',
   capturesAVenir: 'Les captures arrivent bientôt.',
   /** Nom des boutons qui ouvrent une capture en grand. */
   agrandir: 'Agrandir la capture',
@@ -243,6 +264,113 @@ export const realisations: Realisation[] = [
     ],
     technos: ['React', 'TypeScript', 'Symfony', 'MySQL', 'Stripe', 'Leaflet'],
     demo: { label: 'Essayer la démo en ligne', url: 'https://demo.bsandoz.fr' },
+  },
+  {
+    id: 'couvreur',
+    categorie: 'Couvreur · site fictif',
+    type: 'site',
+    exemple: true,
+    titre: 'Sandoz Couverture',
+    resume: 'Site d’artisan couvreur : toit nettoyé en animation, avant / après, devis.',
+    annee: '2026',
+    lien: { label: 'Voir le projet', to: cheminRealisation('couvreur') },
+    apercu: 'site',
+    emplacements: [],
+    captures: [
+      { src: couvreurAccueil, legende: 'Accueil : le toit propre, le devis gratuit et l’appel en un geste' },
+      { src: couvreurNettoyage, legende: 'L’animation d’arrivée : mousse, traitement, puis rinçage du toit' },
+      { src: couvreurAvantApres, legende: 'Avant / après à faire glisser (photos « avant » retouchées, signalées)' },
+      { src: couvreurServices, legende: 'Six services, de l’entretien à la couverture neuve' },
+      { src: couvreurNeufAncien, legende: 'Maison neuve ou maison ancienne : les étapes de chaque chantier' },
+      { src: couvreurDevis, legende: 'Demande de devis en trois blocs, avec photos du toit' },
+    ],
+    contexte:
+      'Une entreprise de couverture imaginaire, installée à Abbeville, pour montrer ce qu’un artisan du bâtiment peut attendre de son site.',
+    besoin:
+      'Rassurer en quelques secondes : montrer le résultat, prouver le sérieux (garanties, assurance, chantier propre) et recevoir des demandes de devis complètes, avec des photos.',
+    solution:
+      'Un site d’une page qui s’ouvre sur un toit couvert de mousse : la mousse de traitement descend, un jet d’eau rince le toit et le découvre propre. Suivent les services, des avant / après à comparer au doigt, le neuf et l’ancien, les garanties et un formulaire de devis guidé.',
+    fonctionnalites: [
+      'Animation d’arrivée : toit sale, traitement, rinçage, toit propre (coupée si l’on préfère moins d’animations)',
+      'Avant / après à faire glisser, à la souris, au doigt ou au clavier',
+      'Maison neuve et maison ancienne : étapes et photos de chantier',
+      'Garanties décennale, biennale et de parfait achèvement, TVA réduite et aides expliquées',
+      'Formulaire de devis guidé : travaux, urgence, type de toit, photos, moment du rappel',
+      'Barre « Appeler / Devis gratuit » toujours visible sur téléphone',
+    ],
+    technos: ['React', 'TypeScript', 'Vite', 'CSS Modules'],
+  },
+  {
+    id: 'avocat',
+    categorie: 'Avocat pénaliste · site fictif',
+    type: 'site',
+    exemple: true,
+    titre: 'Maître Baptiste Sandoz',
+    resume: 'Site d’avocat pénaliste : garde à vue, procédure, juridictions de la Somme.',
+    annee: '2026',
+    lien: { label: 'Voir le projet', to: cheminRealisation('avocat') },
+    apercu: 'site',
+    emplacements: [],
+    captures: [
+      { src: avocatAccueil, legende: 'Accueil : le cabinet, sa spécialité et le palais de justice d’Abbeville' },
+      { src: avocatGardeAVue, legende: 'Encadré d’urgence pour la garde à vue' },
+      { src: avocatDomaines, legende: 'Domaines : défense pénale, victimes, droit routier, exécution des peines' },
+      { src: avocatProcedure, legende: 'Les étapes d’une procédure pénale, expliquées simplement' },
+      { src: avocatJuridictions, legende: 'Les juridictions de la Somme, en photos' },
+      { src: avocatHonoraires, legende: 'Honoraires : convention, aide juridictionnelle, protection juridique' },
+    ],
+    contexte:
+      'Un cabinet d’avocat imaginaire, à Abbeville, pour montrer un site de profession libérale. Je ne suis pas avocat : le site le dit sur chaque page.',
+    besoin:
+      'Qu’on comprenne tout de suite quel avocat on a en face de soi, avec le bon vocabulaire, et qu’une personne inquiète trouve vite quoi faire.',
+    solution:
+      'Un site sobre aux couleurs d’un cabinet : la spécialité affichée dès le titre, un encadré pour la garde à vue, la procédure expliquée étape par étape, les juridictions locales en photo et des honoraires transparents.',
+    fonctionnalites: [
+      'Spécialité visible dès le titre, vocabulaire juridique exact',
+      'Encadré d’urgence « garde à vue » avec appel direct',
+      'Quatre domaines d’intervention numérotés',
+      'Les étapes d’une procédure pénale',
+      'Juridictions de la Somme en photos libres de droits, créditées',
+      'Mentions légales et confidentialité',
+    ],
+    technos: ['React', 'TypeScript', 'Vite', 'CSS Modules'],
+    demo: { label: 'Voir le site fictif', url: 'https://avocat.demo.bsandoz.fr' },
+  },
+  {
+    id: 'architecte',
+    categorie: 'Architecture · site fictif',
+    type: 'site',
+    exemple: true,
+    titre: 'Baptiste Sandoz Architecture',
+    resume: 'Site d’agence d’architecture hôtelière : projets filtrés, fiches, galeries.',
+    annee: '2026',
+    lien: { label: 'Voir le projet', to: cheminRealisation('architecte') },
+    apercu: 'site',
+    emplacements: [],
+    captures: [
+      { src: architecteAccueil, legende: 'Accueil : blanc, marbre et formes géométriques' },
+      { src: architecteAccueilVedettes, legende: 'Projets choisis, mis en avant sur l’accueil' },
+      { src: architecteProjets, legende: 'Les projets, filtrés par catégorie' },
+      { src: architecteProjet, legende: 'Fiche d’un projet : un palace parisien imaginaire' },
+      { src: architecteProjetGalerie, legende: 'Galerie photo d’un projet' },
+      { src: architecteExpertises, legende: 'Expertises : quatre domaines et la démarche' },
+    ],
+    contexte:
+      'Une agence d’architecture parisienne imaginaire, spécialisée dans l’hôtellerie de luxe, pour montrer un site haut de gamme. Je ne suis pas architecte : le site le dit sur chaque page.',
+    besoin:
+      'Faire ressentir l’expertise dès la première image, et laisser les projets parler : des photos grandes, des fiches précises, une navigation calme.',
+    solution:
+      'Un site blanc et minéral, aux formes géométriques : projets filtrés par catégorie, une page par projet avec sa fiche et sa galerie, l’agence, les expertises et un formulaire de contact. Les photos d’hôtels sont libres de droits et créditées.',
+    fonctionnalites: [
+      'Huit projets filtrés par catégorie, sans rechargement',
+      'Une page par projet : fiche, récit, galerie, projet suivant',
+      'Images optimisées automatiquement selon l’écran',
+      'Transitions douces entre les pages, coupées si l’on préfère moins d’animations',
+      'Menu de téléphone natif, sans JavaScript',
+      'Page de crédits photos, mentions légales',
+    ],
+    technos: ['Astro', 'TypeScript', 'CSS natif'],
+    demo: { label: 'Voir le site fictif', url: 'https://architecte.demo.bsandoz.fr' },
   },
   {
     id: 'cadeaux',

@@ -1,6 +1,10 @@
 # Journal des modifications
 
 ## [Non publié]
+### Ajouté (sites fictifs dans les réalisations)
+- Trois sites d'entreprises fictives dans les réalisations, marqués « Exemple » : Sandoz Couverture (couvreur : toit nettoyé en animation, avant / après, devis), Maître Baptiste Sandoz (avocat pénaliste) et Baptiste Sandoz Architecture (architecture hôtelière). Six captures chacun ; lien « Voir le site fictif » pour l'avocat et l'architecte.
+- Sur la page d'un site fictif, une mention sous le résumé : l'entreprise n'existe pas, elle montre ce que je peux réaliser pour ce métier.
+- Filtre par métier : « Professions libérales ».
 ### Modifié (relance « Toujours là ? »)
 - Titre de la fenêtre : « Alors demandez votre devis » (au lieu de « Alors faites un devis »).
 ### Ajouté (relance « Toujours là ? »)
