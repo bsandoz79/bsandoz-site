@@ -1,6 +1,8 @@
 # Journal des modifications
 
 ## [Non publié]
+### Modifié (réalisation Sandoz Couverture)
+- Captures de l'accueil et du rinçage refaites : le toit de la fin de l'animation est maintenant vraiment propre (nouvelle photo sur le site du couvreur).
 ### Ajouté (site fictif de couvreur)
 - Lien « Voir le site fictif » vers https://couvreur.demo.bsandoz.fr sur la page de Sandoz Couverture, maintenant en ligne.
 ### Ajouté (sites fictifs dans les réalisations)
