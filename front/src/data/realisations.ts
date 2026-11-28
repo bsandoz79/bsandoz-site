@@ -47,7 +47,7 @@ import couvreurAccueil from '../assets/realisations/couvreur/accueil.webp';
 import couvreurNettoyage from '../assets/realisations/couvreur/nettoyage.webp';
 import couvreurAvantApres from '../assets/realisations/couvreur/avant-apres.webp';
 import couvreurServices from '../assets/realisations/couvreur/services.webp';
-import couvreurNeufAncien from '../assets/realisations/couvreur/neuf-ancien.webp';
+import couvreurGaranties from '../assets/realisations/couvreur/garanties.webp';
 import couvreurDevis from '../assets/realisations/couvreur/devis.webp';
 import poixAccueil from '../assets/realisations/christophe-poix-moto/accueil.webp';
 import poixContact from '../assets/realisations/christophe-poix-moto/contact.webp';
@@ -279,24 +279,24 @@ export const realisations: Realisation[] = [
     captures: [
       { src: couvreurAccueil, legende: 'Accueil : le toit propre, le devis gratuit et l’appel en un geste' },
       { src: couvreurNettoyage, legende: 'L’animation d’arrivée : mousse, traitement, puis rinçage du toit' },
-      { src: couvreurAvantApres, legende: 'Avant / après à faire glisser (photos « avant » retouchées, signalées)' },
-      { src: couvreurServices, legende: 'Six services, de l’entretien à la couverture neuve' },
-      { src: couvreurNeufAncien, legende: 'Maison neuve ou maison ancienne : les étapes de chaque chantier' },
-      { src: couvreurDevis, legende: 'Demande de devis en trois blocs, avec photos du toit' },
+      { src: couvreurServices, legende: 'Les services en mosaïque de photos' },
+      { src: couvreurAvantApres, legende: 'Avant / après à faire glisser, un exemple par onglet (photos « avant » retouchées, signalées)' },
+      { src: couvreurGaranties, legende: 'Les garanties en grands chiffres qui défilent' },
+      { src: couvreurDevis, legende: 'Demande de devis en trois étapes, avec barre de progression' },
     ],
     contexte:
       'Une entreprise de couverture imaginaire, installée à Abbeville, pour montrer ce qu’un artisan du bâtiment peut attendre de son site.',
     besoin:
       'Rassurer en quelques secondes : montrer le résultat, prouver le sérieux (garanties, assurance, chantier propre) et recevoir des demandes de devis complètes, avec des photos.',
     solution:
-      'Un site d’une page qui s’ouvre sur un toit couvert de mousse : la mousse de traitement descend, un jet d’eau rince le toit et le découvre propre. Suivent les services, des avant / après à comparer au doigt, le neuf et l’ancien, les garanties et un formulaire de devis guidé.',
+      'Un site d’une page, peu de texte et beaucoup d’images, qui s’ouvre sur un toit couvert de mousse : la mousse de traitement descend, un jet d’eau rince le toit et le découvre propre. Chaque section a sa propre mise en page : mosaïque de photos, onglets, frise, grands chiffres, et un devis en trois étapes.',
     fonctionnalites: [
       'Animation d’arrivée : toit sale, traitement, rinçage, toit propre (coupée si l’on préfère moins d’animations)',
-      'Avant / après à faire glisser, à la souris, au doigt ou au clavier',
-      'Maison neuve et maison ancienne : étapes et photos de chantier',
-      'Garanties décennale, biennale et de parfait achèvement, TVA réduite et aides expliquées',
-      'Formulaire de devis guidé : travaux, urgence, type de toit, photos, moment du rappel',
-      'Barre « Appeler / Devis gratuit » toujours visible sur téléphone',
+      'Services en mosaïque de photos, blocs qui apparaissent au défilement',
+      'Avant / après à faire glisser, à la souris, au doigt ou au clavier, un exemple par onglet',
+      'Maison neuve ou ancienne en onglets, déroulé du chantier en frise',
+      'Garanties en grands chiffres qui défilent : 10 ans, 2 ans, 1 an',
+      'Devis en trois étapes avec barre de progression, et barre « Appeler / Devis gratuit » sur téléphone',
     ],
     technos: ['React', 'TypeScript', 'Vite', 'CSS Modules'],
     demo: { label: 'Voir le site fictif', url: 'https://couvreur.demo.bsandoz.fr' },
