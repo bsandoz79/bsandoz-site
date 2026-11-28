@@ -165,3 +165,4 @@ Types de tests :
 | 143 | [Captures du couvreur avec le toit propre](143-fix-captures-couvreur.md) | `fix/captures-couvreur` | 2026-11-28 |
 | 144 | [Captures du couvreur après sa refonte](144-chore-couvreur-refonte.md) | `chore/couvreur-refonte` | 2026-11-28 |
 | 145 | [Garage fictif dans les réalisations](145-feature-realisation-garage.md) | `feature/realisation-garage` | 2026-11-28 |
+| 146 | [Garage : lien et espace pro](146-chore-garage-espace-pro.md) | `chore/garage-espace-pro` | 2026-11-28 |

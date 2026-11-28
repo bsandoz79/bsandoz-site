@@ -1,6 +1,8 @@
 # Journal des modifications
 
 ## [Non publié]
+### Modifié (réalisation Maison Sandoz)
+- Lien « Voir le site fictif » vers https://garage.demo.bsandoz.fr, deux captures de l'espace pro (tableau de bord, planning) et ses fonctionnalités.
 ### Ajouté (réalisation Maison Sandoz)
 - Site fictif de garage haut de gamme dans les réalisations, marqué « Exemple », métier « Artisans et services » : prise de rendez-vous en ligne, prestations, devis ; six captures. Lien vers le site à ajouter quand le sous-domaine sera créé.
 ### Modifié (réalisation Sandoz Couverture)
