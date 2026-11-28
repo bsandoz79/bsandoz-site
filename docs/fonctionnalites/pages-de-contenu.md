@@ -184,7 +184,7 @@ Un site fictif (entreprise imaginaire, faite pour montrer un métier) est une r�
 - sa carte porte le badge « Exemple » (`components/RealisationCard`) ;
 - sa page affiche `pageRealisations.fictif` sous le résumé (`pages/Realisation`, classe `.fictif`).
 
-Fiches actuelles : `couvreur`, `avocat`, `architecte` ; leurs captures 1 280 × 720 viennent des sites construits en local (`apps/couvreur/front` et `apps/avocat/front` de bsandoz-booking, `architecte-demo`).
+Fiches actuelles : `garage`, `couvreur`, `avocat`, `architecte` ; leurs captures 1 280 × 720 viennent des sites construits en local (`apps/couvreur/front` et `apps/avocat/front` de bsandoz-booking, `architecte-demo`).
 
 Pour en ajouter un :
 1. ajouter son identifiant dans `realisationsIds.ts` ;
