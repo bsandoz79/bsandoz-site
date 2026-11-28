@@ -49,6 +49,12 @@ import couvreurAvantApres from '../assets/realisations/couvreur/avant-apres.webp
 import couvreurServices from '../assets/realisations/couvreur/services.webp';
 import couvreurGaranties from '../assets/realisations/couvreur/garanties.webp';
 import couvreurDevis from '../assets/realisations/couvreur/devis.webp';
+import garageAccueil from '../assets/realisations/garage/accueil.webp';
+import garagePrestations from '../assets/realisations/garage/prestations.webp';
+import garageRendezVous from '../assets/realisations/garage/rendez-vous.webp';
+import garageCreneaux from '../assets/realisations/garage/creneaux.webp';
+import garageAtelier from '../assets/realisations/garage/atelier.webp';
+import garageDevis from '../assets/realisations/garage/devis.webp';
 import poixAccueil from '../assets/realisations/christophe-poix-moto/accueil.webp';
 import poixContact from '../assets/realisations/christophe-poix-moto/contact.webp';
 import poixGalerie from '../assets/realisations/christophe-poix-moto/galerie.webp';
@@ -264,6 +270,41 @@ export const realisations: Realisation[] = [
     ],
     technos: ['React', 'TypeScript', 'Symfony', 'MySQL', 'Stripe', 'Leaflet'],
     demo: { label: 'Essayer la démo en ligne', url: 'https://demo.bsandoz.fr' },
+  },
+  {
+    id: 'garage',
+    categorie: 'Garage automobile · site fictif',
+    type: 'site',
+    exemple: true,
+    titre: 'Maison Sandoz',
+    resume: 'Garage haut de gamme : prise de rendez-vous en ligne, prestations, devis.',
+    annee: '2026',
+    lien: { label: 'Voir le projet', to: cheminRealisation('garage') },
+    apercu: 'site',
+    emplacements: [],
+    captures: [
+      { src: garageAccueil, legende: 'Accueil : une photo, le texte au premier plan' },
+      { src: garagePrestations, legende: 'Les prestations, par catégorie, avec la photo qui suit la ligne survolée' },
+      { src: garageRendezVous, legende: 'Prise de rendez-vous : les prestations à cocher, le total à côté' },
+      { src: garageCreneaux, legende: 'Date et heure : seuls les créneaux assez longs pour la durée totale' },
+      { src: garageAtelier, legende: 'L’atelier : garantie constructeur préservée, un seul interlocuteur' },
+      { src: garageDevis, legende: 'Demande de devis pour une réparation, avec photos' },
+    ],
+    contexte:
+      'Un garage automobile imaginaire, à Amiens, pour montrer un site de garagiste haut de gamme. Je ne suis pas garagiste : le site le dit sur chaque page.',
+    besoin:
+      'Que le client réserve seul sa vidange, son diagnostic ou son passage au contrôle technique, à un horaire qui tient compte de la durée des travaux, et qu’il puisse demander un devis pour le reste. Le tout avec une image de marque haut de gamme.',
+    solution:
+      'Une arrivée sur une seule photo, le texte au premier plan ; les prestations présentées comme une carte, chacune réservable en un clic ; un module de rendez-vous en quatre étapes avec le récapitulatif à côté ; un devis court. Noir, ivoire et or, titres en Bodoni.',
+    fonctionnalites: [
+      'Prise de rendez-vous en quatre étapes : prestations, véhicule, date et heure, coordonnées',
+      'Créneaux calculés selon la durée totale des prestations choisies',
+      'Véhicule de courtoisie et voiturier en option, total mis à jour',
+      'Prestations par catégorie, « Réserver » qui remplit le rendez-vous',
+      'Contrôle technique expliqué : pré-contrôle et passage au centre agréé',
+      'Demande de devis avec photos, barre « Appeler / Rendez-vous » sur téléphone',
+    ],
+    technos: ['React', 'TypeScript', 'Vite', 'CSS Modules'],
   },
   {
     id: 'couvreur',

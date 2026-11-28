@@ -1,6 +1,8 @@
 # Journal des modifications
 
 ## [Non publié]
+### Ajouté (réalisation Maison Sandoz)
+- Site fictif de garage haut de gamme dans les réalisations, marqué « Exemple », métier « Artisans et services » : prise de rendez-vous en ligne, prestations, devis ; six captures. Lien vers le site à ajouter quand le sous-domaine sera créé.
 ### Modifié (réalisation Sandoz Couverture)
 - Captures, solution et fonctionnalités mises à jour après la refonte du site du couvreur (mosaïque de photos, onglets, grands chiffres, devis en trois étapes).
 ### Modifié (réalisation Sandoz Couverture)
