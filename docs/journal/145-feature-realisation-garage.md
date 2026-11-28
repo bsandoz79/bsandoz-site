@@ -18,4 +18,4 @@ Lancer : `npm run test -w front`, `npm run lint`, `npm run build`
 - `front/src/assets/realisations/garage/`
 
 ## Reste ouvert
-- Lien « Voir le site fictif » vers https://garage.demo.bsandoz.fr, dès que le sous-domaine est créé et le site envoyé.
+- ~~Lien vers le site~~ : fait dans la fiche 146.

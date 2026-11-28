@@ -117,7 +117,7 @@ describe('Page Réalisations', () => {
       expect(screen.getByText(/Site fictif : cette entreprise n’existe pas/)).toBeInTheDocument();
       unmount();
     }
-    for (const id of ['couvreur', 'avocat', 'architecte']) {
+    for (const id of ['garage', 'couvreur', 'avocat', 'architecte']) {
       const { unmount } = afficher(`/realisations/${id}`);
       expect(screen.getByRole('link', { name: /Voir le site fictif/ })).toHaveAttribute('href', `https://${id}.demo.bsandoz.fr`);
       unmount();

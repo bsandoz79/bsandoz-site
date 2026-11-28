@@ -55,6 +55,8 @@ import garageRendezVous from '../assets/realisations/garage/rendez-vous.webp';
 import garageCreneaux from '../assets/realisations/garage/creneaux.webp';
 import garageAtelier from '../assets/realisations/garage/atelier.webp';
 import garageDevis from '../assets/realisations/garage/devis.webp';
+import garageProTableau from '../assets/realisations/garage/pro-tableau.webp';
+import garageProPlanning from '../assets/realisations/garage/pro-planning.webp';
 import poixAccueil from '../assets/realisations/christophe-poix-moto/accueil.webp';
 import poixContact from '../assets/realisations/christophe-poix-moto/contact.webp';
 import poixGalerie from '../assets/realisations/christophe-poix-moto/galerie.webp';
@@ -277,7 +279,7 @@ export const realisations: Realisation[] = [
     type: 'site',
     exemple: true,
     titre: 'Maison Sandoz',
-    resume: 'Garage haut de gamme : prise de rendez-vous en ligne, prestations, devis.',
+    resume: 'Garage haut de gamme : rendez-vous en ligne, devis et espace pro.',
     annee: '2026',
     lien: { label: 'Voir le projet', to: cheminRealisation('garage') },
     apercu: 'site',
@@ -289,6 +291,8 @@ export const realisations: Realisation[] = [
       { src: garageCreneaux, legende: 'Date et heure : seuls les créneaux assez longs pour la durée totale' },
       { src: garageAtelier, legende: 'L’atelier : garantie constructeur préservée, un seul interlocuteur' },
       { src: garageDevis, legende: 'Demande de devis pour une réparation, avec photos' },
+      { src: garageProTableau, legende: 'Espace pro : la journée, la semaine, les devis à chiffrer' },
+      { src: garageProPlanning, legende: 'Espace pro : le planning de l’atelier, couleur selon le type de travaux' },
     ],
     contexte:
       'Un garage automobile imaginaire, à Amiens, pour montrer un site de garagiste haut de gamme. Je ne suis pas garagiste : le site le dit sur chaque page.',
@@ -303,8 +307,11 @@ export const realisations: Realisation[] = [
       'Prestations par catégorie, « Réserver » qui remplit le rendez-vous',
       'Contrôle technique expliqué : pré-contrôle et passage au centre agréé',
       'Demande de devis avec photos, barre « Appeler / Rendez-vous » sur téléphone',
+      'Espace pro à essayer : planning, fiches de rendez-vous, devis, tarifs et fermetures (rien n’est enregistré)',
+      'Un rendez-vous pris sur le site apparaît aussitôt dans le planning, un tarif changé s’affiche sur le site',
     ],
     technos: ['React', 'TypeScript', 'Vite', 'CSS Modules'],
+    demo: { label: 'Voir le site fictif', url: 'https://garage.demo.bsandoz.fr' },
   },
   {
     id: 'couvreur',
