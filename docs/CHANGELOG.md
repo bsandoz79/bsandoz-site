@@ -1,6 +1,8 @@
 # Journal des modifications
 
 ## [Non publié]
+### Ajouté (réalisation Lumen)
+- Site fictif de detailing à domicile dans les réalisations, marqué « Exemple », métier « Artisans et services » : réservation en étapes avec prix en direct, créneaux libres et temps de route selon la commune, espace pro commun (journée, planning, demandes, clients, tarifs, horaires) ; huit captures et lien vers https://detailling-auto.demo.bsandoz.fr.
 ### Modifié (réalisation Maison Sandoz)
 - Lien « Voir le site fictif » vers https://garage.demo.bsandoz.fr, deux captures de l'espace pro (tableau de bord, planning) et ses fonctionnalités.
 ### Ajouté (réalisation Maison Sandoz)

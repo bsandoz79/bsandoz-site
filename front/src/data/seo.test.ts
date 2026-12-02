@@ -15,7 +15,7 @@ describe('SEO', () => {
     expect(chemins).toContain(pages.rendezVous.path);
     expect(chemins.filter((c) => c.startsWith('/mon-espace'))).toEqual([]);
     // Pages publiques, plus une page par réalisation.
-    expect(chemins).toHaveLength(Object.keys(pages).length - pagesNonIndexees.length + 11);
+    expect(chemins).toHaveLength(Object.keys(pages).length - pagesNonIndexees.length + 12);
     expect(chemins).toContain('/realisations/alterno');
     expect(chemins).toContain('/realisations/choptonchargeur');
     expect(chemins).toContain('/realisations/cadeaux');
@@ -23,6 +23,7 @@ describe('SEO', () => {
     expect(chemins).toContain('/realisations/crocs');
     expect(chemins).toContain('/realisations/couvreur');
     expect(chemins).toContain('/realisations/garage');
+    expect(chemins).toContain('/realisations/lumen');
     expect(chemins).toContain('/realisations/avocat');
     expect(chemins).toContain('/realisations/architecte');
   });

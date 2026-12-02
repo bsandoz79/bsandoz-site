@@ -22,6 +22,7 @@ export const secteurDe: Record<string, Exclude<Secteur, 'tous'>> = {
   crocs: 'commerce',
   'christophe-poix-moto': 'artisans',
   'demo-detailing': 'artisans',
+  lumen: 'artisans',
   garage: 'artisans',
   couvreur: 'artisans',
   avocat: 'liberales',
