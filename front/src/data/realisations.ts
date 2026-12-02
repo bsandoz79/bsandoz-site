@@ -57,6 +57,14 @@ import garageAtelier from '../assets/realisations/garage/atelier.webp';
 import garageDevis from '../assets/realisations/garage/devis.webp';
 import garageProTableau from '../assets/realisations/garage/pro-tableau.webp';
 import garageProPlanning from '../assets/realisations/garage/pro-planning.webp';
+import lumenAccueil from '../assets/realisations/lumen/accueil.webp';
+import lumenServices from '../assets/realisations/lumen/services.webp';
+import lumenVehicule from '../assets/realisations/lumen/vehicule.webp';
+import lumenFormules from '../assets/realisations/lumen/formules.webp';
+import lumenCreneaux from '../assets/realisations/lumen/creneaux.webp';
+import lumenProAujourdhui from '../assets/realisations/lumen/pro-aujourdhui.webp';
+import lumenProPlanning from '../assets/realisations/lumen/pro-planning.webp';
+import lumenProDemandes from '../assets/realisations/lumen/pro-demandes.webp';
 import poixAccueil from '../assets/realisations/christophe-poix-moto/accueil.webp';
 import poixContact from '../assets/realisations/christophe-poix-moto/contact.webp';
 import poixGalerie from '../assets/realisations/christophe-poix-moto/galerie.webp';
@@ -272,6 +280,45 @@ export const realisations: Realisation[] = [
     ],
     technos: ['React', 'TypeScript', 'Symfony', 'MySQL', 'Stripe', 'Leaflet'],
     demo: { label: 'Essayer la démo en ligne', url: 'https://demo.bsandoz.fr' },
+  },
+  {
+    id: 'lumen',
+    categorie: 'Detailing auto · site fictif',
+    type: 'site',
+    exemple: true,
+    titre: 'Lumen',
+    resume: 'Detailing à domicile : réservation, trajets au planning, espace pro.',
+    annee: '2026',
+    lien: { label: 'Voir le projet', to: cheminRealisation('lumen') },
+    apercu: 'site',
+    emplacements: [],
+    captures: [
+      { src: lumenAccueil, legende: 'Accueil : la promesse, deux boutons, puis les atouts' },
+      { src: lumenServices, legende: 'Six services en onglets, la photo suit l’onglet choisi' },
+      { src: lumenVehicule, legende: 'Les soins pointés sur la voiture, pour les particuliers ou les pros' },
+      { src: lumenFormules, legende: 'Réservation : le prix de chaque formule, le devis qui suit chaque choix' },
+      { src: lumenCreneaux, legende: 'Créneaux libres seulement, temps de route vers la commune déjà compté' },
+      { src: lumenProAujourdhui, legende: 'Espace pro : la journée, les trous libres, les demandes à confirmer' },
+      { src: lumenProPlanning, legende: 'Planning de la semaine, avec la route réservée avant chaque rendez-vous' },
+      { src: lumenProDemandes, legende: 'Les demandes reçues par le site, à confirmer ou refuser' },
+    ],
+    contexte:
+      'Une entreprise de detailing imaginaire, à Amiens, pour montrer un site de nettoyage auto à domicile complet, avec son espace pro. Je ne suis pas laveur : le site le dit sur chaque page.',
+    besoin:
+      'Que le client réserve seul, voie le prix exact pendant qu’il choisit, et ne puisse prendre qu’un créneau réellement libre, en comptant le temps de route jusqu’à chez lui. Que l’artisan gère tout depuis son téléphone : planning, demandes, clients, tarifs, horaires.',
+    solution:
+      'Un site vitrine aux couleurs d’un laveur pro (bleu nuit et vert), un parcours de réservation en étapes, et l’espace pro commun à mes sites, branché dessus : ce que le client réserve arrive dans le planning, ce que le pro change (prix, horaires, congés) s’affiche aussitôt sur le site.',
+    fonctionnalites: [
+      'Réservation en étapes : véhicule, formule, options, lieu, créneau, coordonnées',
+      'Prix calculé à chaque choix, code promo, durée affichée',
+      'Temps de route estimé depuis l’atelier selon la commune, bloqué avant le rendez-vous',
+      'Créneaux proposés selon les horaires, les congés et les rendez-vous déjà pris',
+      'Espace pro : journée, planning semaine et jour, demandes, clients, tarifs, horaires',
+      'RGPD : export et effacement d’un client, durée de conservation, page dédiée',
+      'Sécurité : CSP stricte, HTTPS imposé, déconnexion après 30 minutes',
+    ],
+    technos: ['React', 'TypeScript', 'Vite', 'CSS Modules'],
+    demo: { label: 'Voir le site fictif', url: 'https://detailling-auto.demo.bsandoz.fr' },
   },
   {
     id: 'garage',

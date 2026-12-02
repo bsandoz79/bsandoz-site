@@ -166,3 +166,4 @@ Types de tests :
 | 144 | [Captures du couvreur après sa refonte](144-chore-couvreur-refonte.md) | `chore/couvreur-refonte` | 2026-11-28 |
 | 145 | [Garage fictif dans les réalisations](145-feature-realisation-garage.md) | `feature/realisation-garage` | 2026-11-28 |
 | 146 | [Garage : lien et espace pro](146-chore-garage-espace-pro.md) | `chore/garage-espace-pro` | 2026-11-28 |
+| 147 | [Lumen, detailing fictif, dans les réalisations](147-feature-realisation-lumen.md) | `feature/realisation-lumen` | 2026-12-02 |

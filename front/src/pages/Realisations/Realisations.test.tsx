@@ -38,11 +38,11 @@ describe('Page Réalisations', () => {
     const cartes = () => screen.getAllByRole('article').map((a) => a.getAttribute('aria-labelledby'));
 
     expect(screen.getByRole('radio', { name: 'Tout' })).toBeChecked();
-    expect(screen.getByText('11 projets')).toBeInTheDocument();
-    expect(cartes()).toHaveLength(11);
+    expect(screen.getByText('12 projets')).toBeInTheDocument();
+    expect(cartes()).toHaveLength(12);
 
     await user.click(screen.getByRole('radio', { name: 'Sites web' }));
-    expect(screen.getByText('8 projets')).toBeInTheDocument();
+    expect(screen.getByText('9 projets')).toBeInTheDocument();
     expect(screen.getByRole('article', { name: 'Croc’s' })).toBeInTheDocument();
     expect(screen.getByRole('article', { name: 'Shop ton chargeur' })).toBeInTheDocument();
     expect(screen.queryByRole('article', { name: "O'RDV" })).not.toBeInTheDocument();
@@ -55,7 +55,7 @@ describe('Page Réalisations', () => {
     expect(screen.getByRole('article', { name: 'Alterno' })).toBeInTheDocument();
 
     await user.click(screen.getByRole('radio', { name: 'Tout' }));
-    expect(cartes()).toHaveLength(11);
+    expect(cartes()).toHaveLength(12);
   });
 
   it('reprend le filtre de l’adresse, et ignore un filtre inconnu', () => {
@@ -66,7 +66,7 @@ describe('Page Réalisations', () => {
 
     afficher(`${pages.realisations.path}?type=inconnu`);
     expect(screen.getByRole('radio', { name: 'Tout' })).toBeChecked();
-    expect(screen.getAllByRole('article')).toHaveLength(11);
+    expect(screen.getAllByRole('article')).toHaveLength(12);
   });
 
   it('présente Cadeaux : captures, fonctionnalités et lien vers le site', () => {
@@ -90,7 +90,8 @@ describe('Page Réalisations', () => {
     expect(screen.getByRole('radio', { name: 'Tous les métiers' })).toBeChecked();
 
     await user.click(screen.getByRole('radio', { name: 'Artisans et services' }));
-    expect(screen.getByText('4 projets')).toBeInTheDocument();
+    expect(screen.getByText('5 projets')).toBeInTheDocument();
+    expect(screen.getByRole('article', { name: /Lumen/ })).toHaveTextContent('Exemple');
     expect(screen.getByRole('article', { name: /Maison Sandoz/ })).toHaveTextContent('Exemple');
     expect(screen.getByRole('article', { name: 'Christophe Poix Moto' })).toBeInTheDocument();
     expect(screen.getByRole('article', { name: 'Perfect Clean' })).toBeInTheDocument();
@@ -112,7 +113,7 @@ describe('Page Réalisations', () => {
   });
 
   it('les sites fictifs sont signalés sur leur page, avec un lien vers le site', () => {
-    for (const id of ['garage', 'couvreur', 'avocat', 'architecte']) {
+    for (const id of ['lumen', 'garage', 'couvreur', 'avocat', 'architecte']) {
       const { unmount } = afficher(`/realisations/${id}`);
       expect(screen.getByText(/Site fictif : cette entreprise n’existe pas/)).toBeInTheDocument();
       unmount();
@@ -122,6 +123,8 @@ describe('Page Réalisations', () => {
       expect(screen.getByRole('link', { name: /Voir le site fictif/ })).toHaveAttribute('href', `https://${id}.demo.bsandoz.fr`);
       unmount();
     }
+    afficher('/realisations/lumen');
+    expect(screen.getByRole('link', { name: /Voir le site fictif/ })).toHaveAttribute('href', 'https://detailling-auto.demo.bsandoz.fr');
   });
 
   it('une vraie réalisation n’est pas signalée comme fictive', () => {
