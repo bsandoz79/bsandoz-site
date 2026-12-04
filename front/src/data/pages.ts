@@ -31,9 +31,9 @@ export type PageInfo = {
 export const pages = {
   accueil: {
     path: '/',
-    title: 'Création de site internet à Amiens · Développeur web',
+    title: 'Création de site internet et site vitrine à Amiens',
     description:
-      'Développeur web à Amiens : création de sites internet sur mesure, prise de rendez-vous en ligne et applis pour artisans, commerçants et indépendants de la Somme.',
+      'Création de site internet et site vitrine à Amiens (Somme), dès 99 € : sur mesure, avec rendez-vous en ligne, pour artisans, commerçants et indépendants.',
     heading: 'Un site à vous, que vous modifiez vous-même.',
   },
   realisations: {
