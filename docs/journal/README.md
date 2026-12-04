@@ -168,3 +168,4 @@ Types de tests :
 | 146 | [Garage : lien et espace pro](146-chore-garage-espace-pro.md) | `chore/garage-espace-pro` | 2026-11-28 |
 | 147 | [Lumen, detailing fictif, dans les réalisations](147-feature-realisation-lumen.md) | `feature/realisation-lumen` | 2026-12-02 |
 | 148 | [Lien vers l'annuaire Je suis numérique](148-feature-lien-jesuisnumerique.md) | `claude/project-thread-0fd5ft` | 2026-12-04 |
+| 149 | [Référencement local à Amiens](149-feature-seo-local-amiens.md) | `claude/project-thread-cozcwu` | 2026-12-04 |
