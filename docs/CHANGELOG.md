@@ -1,6 +1,10 @@
 # Journal des modifications
 
 ## [Non publié]
+### Modifié (référencement local à Amiens)
+- Accueil : titre « Création de site internet et site vitrine à Amiens », description avec « site vitrine », Amiens (Somme) et le prix de départ (dès 99 €).
+- Données structurées de l'entreprise : formules et prix de départ (OfferCatalog), fourchette de prix, domaines (`knowsAbout`), identifiant et image.
+- Page d'accueil lisible sans JavaScript : section « Les tarifs » avec les trois formules. 3 tests.
 ### Ajouté (annuaire Je suis numérique)
 - Petit lien « Référencé sur Je suis numérique » dans le bas du pied de page, à côté des droits, vers https://www.jesuisnumerique.fr (lien retour demandé par l'annuaire), aussi dans les pages lisibles sans JavaScript. 2 tests.
 ### Ajouté (réalisation Lumen)

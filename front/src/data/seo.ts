@@ -1,5 +1,6 @@
 import type { QuestionFaq } from './faq';
 import { contact } from './navigation';
+import { formules } from './offres';
 import { pages, site } from './pages';
 import { cheminRealisation, idsRealisations } from './realisationsIds';
 
@@ -56,6 +57,7 @@ export function jsonLdEntreprise() {
   return {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
+    '@id': `${urlComplete('/')}#entreprise`,
     name: site.name,
     description: pages.accueil.description,
     url: urlComplete('/'),
@@ -77,7 +79,31 @@ export function jsonLdEntreprise() {
     ],
     founder: { '@type': 'Person', name: site.name, jobTitle: 'Développeur web' },
     logo: urlComplete('/logo.png'),
+    image: urlComplete('/logo.png'),
+    priceRange: `À partir de ${Math.min(...formules.map((f) => f.prix))} €`,
+    knowsAbout: ['Création de site internet', 'Site vitrine', 'Référencement local', 'Prise de rendez-vous en ligne'],
+    hasOfferCatalog: jsonLdOffres(),
     sameAs: [contact.portfolio, ...contact.reseaux.map((r) => r.url)],
+  };
+}
+
+/** Les formules de site et leur prix de départ (schema.org OfferCatalog), dans les données de l'entreprise. */
+export function jsonLdOffres() {
+  return {
+    '@type': 'OfferCatalog',
+    name: 'Création de site internet à Amiens',
+    itemListElement: formules.map((f) => ({
+      '@type': 'Offer',
+      name: `Site ${f.nom}`,
+      description: f.description,
+      url: urlComplete('/'),
+      priceSpecification: {
+        '@type': 'PriceSpecification',
+        ...(f.prixMinimum ? { minPrice: f.prix } : { price: f.prix }),
+        priceCurrency: 'EUR',
+      },
+      itemOffered: { '@type': 'Service', name: `Site ${f.nom}`, areaServed: 'Amiens, Somme, France' },
+    })),
   };
 }
 

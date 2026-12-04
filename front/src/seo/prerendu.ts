@@ -4,13 +4,14 @@
  * (titre, présentation, services, coordonnées). L'application React remplace ce contenu au chargement.
  * Les textes viennent des mêmes données que le site : rien n'est écrit deux fois.
  */
-import { autonomie, hero, methode, metiers } from '../data/accueil';
+import { autonomie, hero, methode, metiers, tarifs } from '../data/accueil';
 import { aPropos } from '../data/apropos';
 import { questionsFaq } from '../data/faq';
 import { deroulementInformatique, informatiqueMentions, pageInformatique, servicesInformatique } from '../data/informatique';
 import { pagesMetier, type PageMetierId } from '../data/metiers';
 import { exempleRestaurant } from '../data/restaurant';
 import { contact, footer } from '../data/navigation';
+import { A_PARTIR_DE, formatPrix, formules } from '../data/offres';
 import { pages, site, type PageInfo } from '../data/pages';
 import { pageRealisations, realisations } from '../data/realisations';
 import { cheminRealisation } from '../data/realisationsIds';
@@ -101,6 +102,11 @@ function accueil(): PageStatique {
     section(
       'Mes réalisations',
       `<ul>${realisations.map((r) => `<li>${lien(cheminRealisation(r.id), r.titre)} : ${echapper(r.resume)}</li>`).join('')}</ul>`,
+    ),
+    section(
+      tarifs.titre,
+      p(tarifs.intro) +
+        liste(formules.map((f) => `Site ${f.nom}, ${f.prixMinimum ? `${A_PARTIR_DE} ` : ''}${formatPrix(f.prix)}, en ligne en ${f.delai} : ${f.description}`)),
     ),
     section(methode.title, `<ol>${methode.steps.map((s) => `<li>${echapper(`${s.title} : ${s.text}`)}</li>`).join('')}</ol>`),
     section(

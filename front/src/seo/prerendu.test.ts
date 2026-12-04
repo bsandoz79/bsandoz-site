@@ -23,6 +23,8 @@ describe('Pages lisibles sans JavaScript', () => {
     expect(accueil.contenu).toMatch(/<h1>[^<]*Amiens/);
     expect(accueil.contenu).toContain(contact.adresse.rue);
     expect(accueil.contenu).toContain('Questions fréquentes');
+    // Les formules et leurs prix, lisibles sans JavaScript (recherches « site vitrine Amiens »).
+    expect(accueil.contenu).toContain('Site Vitrine, à partir de 99');
     const types = accueil.jsonLd.map((j) => (j as { '@type': string })['@type']);
     expect(types).toEqual(['ProfessionalService', 'FAQPage']);
   });

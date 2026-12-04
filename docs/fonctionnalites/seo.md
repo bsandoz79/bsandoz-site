@@ -15,9 +15,8 @@ flowchart TB
   inx --> dep["deploy.yml : scripts/indexnow.mjs<br/>(après l'envoi FTP)"]
   seo --> pm["components/PageMeta<br/>titre · description · canonique · noindex"]
   seo --> sd["components/StructuredData (JSON-LD)"]
-  sd --> h["Accueil : ProfessionalService"]
+  sd --> h["Accueil : ProfessionalService<br/>+ OfferCatalog (formules et prix)"]
   sd --> f["Accueil (section FAQ) : FAQPage"]
-  sd --> t["Tarifs : OfferCatalog"]
   seo --> pr["seo/prerendu.ts + scripts/prerendu.ts<br/>(après vite build)"]
   pr --> html["dist/<page>.html<br/>titre · canonique · JSON-LD · texte"]
 ```
@@ -36,6 +35,13 @@ flowchart TB
 Après `vite build`, `scripts/prerendu.ts` (construit avec `vite build --ssr`, lancé par node) écrit une page HTML par page publique : `dist/a-propos.html`, `dist/realisations/ordv.html`… Chaque page a son titre, sa description, sa canonique, son fil d'Ariane et son texte principal. Le `.htaccess` sert `/a-propos` depuis `a-propos.html`. React remplace ce contenu au chargement.
 
 Ce texte est placé dans `<div data-statique>`. Le petit script du `<head>` (`index.html`) pose la classe `js` sur `<html>`, et `base.css` cache alors ce bloc (`.js [data-statique] { display: none }`) : les visiteurs ne voient jamais la page sans mise en forme avant React. Les robots qui lisent le HTML et les navigateurs sans JavaScript, eux, lisent le texte.
+
+## Référencement local (Amiens)
+Recherches visées : « site internet Amiens », « site vitrine Amiens », « création site Amiens ».
+- Titre de l'accueil : « Création de site internet et site vitrine à Amiens » ; description avec Amiens (Somme) et « dès 99 € » (160 caractères au plus, vérifié par un test).
+- `jsonLdEntreprise()` : adresse à Amiens, zones servies (Amiens, Abbeville, Somme, France), `priceRange`, `knowsAbout`, et `hasOfferCatalog` = `jsonLdOffres()` (les formules de `data/offres.ts`, prix de départ en `minPrice`).
+- La page d'accueil sans JavaScript liste les formules et leurs prix.
+- Hors du code, le plus important : la fiche Google Business Profile à Amiens et les avis clients.
 
 ## Comment l'appeler
 ```tsx
