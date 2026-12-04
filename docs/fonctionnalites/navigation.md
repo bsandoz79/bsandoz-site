@@ -48,6 +48,7 @@ L'en-tête est collé en haut de l'écran. `components/Header/useMasquageAuDefil
 
 ## Pied de page
 Fond bleu marine : bande d'appel à l'action (estimer, rendez-vous), présentation, « Le site », « Contact », puis droits et pages légales (`components/Footer`, textes dans `data/navigation.ts`).
+À côté des droits, un petit lien « Référencé sur Je suis numérique » (`footer.annuaire`) : c'est le lien retour que demande l'annuaire https://www.jesuisnumerique.fr pour valider l'inscription. Il est discret mais bien visible et suivi (pas de `nofollow`), sur toutes les pages, y compris dans les pages lisibles sans JavaScript (`src/seo/prerendu.ts`) : un lien caché (`display: none`, texte de la couleur du fond) peut être pénalisé par Google et ne serait pas vu par l'annuaire.
 
 ## Revenir en haut
 `components/RetourHaut` : petit bouton rond et transparent (verre dépoli) avec une flèche, en bas à droite. Il apparaît une fois la page descendue de plus de `retourHaut.seuil` (600 px, `data/navigation.ts`) et ramène en haut au clic : en douceur, ou d'un coup si le visiteur réduit les animations. Caché, il est hors du parcours clavier. Sur mobile, il se pose au-dessus de la barre « Estimer » quand elle est affichée (`barreMobileVisible`, `components/MobileBar`).

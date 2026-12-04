@@ -184,6 +184,13 @@
   }
 }
 
+/* « Référencé sur Je suis numérique » : petit lien discret à côté des droits (lien retour demandé par l'annuaire). */
+.annuaire a {
+  text-decoration: underline;
+  text-decoration-color: var(--color-line-on-dark);
+  text-underline-offset: 0.15em;
+}
+
 /* Lien vers un réseau social : petite icône au trait devant le nom. */
 .liste .reseau {
   display: inline-flex;

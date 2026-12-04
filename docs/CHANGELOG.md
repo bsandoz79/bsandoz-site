@@ -1,6 +1,8 @@
 # Journal des modifications
 
 ## [Non publié]
+### Ajouté (annuaire Je suis numérique)
+- Petit lien « Référencé sur Je suis numérique » dans le bas du pied de page, à côté des droits, vers https://www.jesuisnumerique.fr (lien retour demandé par l'annuaire), aussi dans les pages lisibles sans JavaScript. 2 tests.
 ### Ajouté (réalisation Lumen)
 - Site fictif de detailing à domicile dans les réalisations, marqué « Exemple », métier « Artisans et services » : réservation en étapes avec prix en direct, créneaux libres et temps de route selon la commune, espace pro commun (journée, planning, demandes, clients, tarifs, horaires) ; huit captures et lien vers https://detailling-auto.demo.bsandoz.fr.
 ### Modifié (réalisation Maison Sandoz)

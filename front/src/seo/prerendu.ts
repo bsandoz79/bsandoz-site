@@ -10,7 +10,7 @@ import { questionsFaq } from '../data/faq';
 import { deroulementInformatique, informatiqueMentions, pageInformatique, servicesInformatique } from '../data/informatique';
 import { pagesMetier, type PageMetierId } from '../data/metiers';
 import { exempleRestaurant } from '../data/restaurant';
-import { contact } from '../data/navigation';
+import { contact, footer } from '../data/navigation';
 import { pages, site, type PageInfo } from '../data/pages';
 import { pageRealisations, realisations } from '../data/realisations';
 import { cheminRealisation } from '../data/realisationsIds';
@@ -75,7 +75,7 @@ function enveloppe(corps: string): string {
   return (
     `<header><nav aria-label="Navigation principale"><ul>${nav.map((n) => `<li>${lien(n.path, n.title)}</li>`).join('')}</ul></nav></header>` +
     `<main>${corps}</main>` +
-    `<footer><address>${coordonnees.map(echapper).join('<br />')}</address></footer>`
+    `<footer><address>${coordonnees.map(echapper).join('<br />')}</address><p>${lien(footer.annuaire.url, footer.annuaire.label)}</p></footer>`
   );
 }
 
