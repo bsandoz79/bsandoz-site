@@ -1,6 +1,6 @@
 import { questionsFaq } from './faq';
 import { pages } from './pages';
-import { INDEXNOW_CLE, cheminsIndexables, pagesNonIndexees, genererSitemap, jsonLdEntreprise, jsonLdFaq, requeteIndexNow, robotsTxt, urlComplete } from './seo';
+import { INDEXNOW_CLE, cheminsIndexables, pagesNonIndexees, genererSitemap, jsonLdEntreprise, jsonLdOffres, jsonLdFaq, requeteIndexNow, robotsTxt, urlComplete } from './seo';
 
 describe('SEO', () => {
   it('construit les adresses complètes', () => {
@@ -75,5 +75,22 @@ describe('SEO', () => {
 
   it('relie le site au portfolio et aux réseaux sociaux (sameAs)', () => {
     expect(jsonLdEntreprise().sameAs).toEqual(['https://portfolio.bsandoz.fr', 'https://www.instagram.com/bsandoz_/', 'https://www.facebook.com/bsandoz']);
+  });
+
+  it('vise « site internet » et « site vitrine » à Amiens dans le titre et la description de l’accueil', () => {
+    expect(pages.accueil.title).toMatch(/site internet.*site vitrine.*Amiens/i);
+    expect(pages.accueil.description).toContain('Amiens');
+    expect(pages.accueil.description).toContain('site vitrine');
+    expect(pages.accueil.description.length).toBeLessThanOrEqual(160);
+  });
+
+  it('décrit les trois formules et leur prix de départ (OfferCatalog), reliés à l’entreprise', () => {
+    const offres = jsonLdOffres();
+    expect(offres.itemListElement.map((o) => o.name)).toEqual(['Site Vitrine', 'Site Vitrine+', 'Site Fonctionnel']);
+    expect(offres.itemListElement[0].priceSpecification).toEqual({ '@type': 'PriceSpecification', minPrice: 99, priceCurrency: 'EUR' });
+    const entreprise = jsonLdEntreprise();
+    expect(entreprise.hasOfferCatalog).toEqual(offres);
+    expect(entreprise.priceRange).toBe('À partir de 99 €');
+    expect(entreprise['@id']).toBe('https://bsandoz.fr/#entreprise');
   });
 });
