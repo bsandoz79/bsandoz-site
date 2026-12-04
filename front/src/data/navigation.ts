@@ -92,6 +92,8 @@ export const footer = {
     { label: 'Questions fréquentes', to: lienFaq },
   ] satisfies NavLink[],
   droits: (annee: number) => `© ${annee} Baptiste Sandoz`,
+  /** Lien discret vers l'annuaire Je suis numérique, qui demande un lien retour pour valider l'inscription. */
+  annuaire: { label: 'Référencé sur Je suis numérique', url: 'https://www.jesuisnumerique.fr' },
   legal: [
     { label: 'Mentions légales', to: pages.mentionsLegales.path },
     { label: 'CGV', to: pages.cgv.path },

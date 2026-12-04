@@ -139,7 +139,15 @@ export function Footer() {
         </div>
 
         <div className={styles.bas}>
-          <p>{footer.droits(ANNEE)}</p>
+          <p>
+            {footer.droits(ANNEE)}
+            <span className={styles.annuaire}>
+              {' · '}
+              <a href={footer.annuaire.url} target="_blank" rel="noopener">
+                {footer.annuaire.label}
+              </a>
+            </span>
+          </p>
           <MoyensPaiement label={paiement.label} moyens={paiement.moyens} liens={paiement.liens} taille="petite" />
           <nav aria-label={footer.legalLabel}>
             <ul className={styles.legal}>

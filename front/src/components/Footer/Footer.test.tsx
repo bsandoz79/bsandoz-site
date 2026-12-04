@@ -118,4 +118,11 @@ describe('Footer', () => {
     expect(within(metiers).getByRole('link', { name: 'Professions libérales' })).toHaveAttribute('href', pages.liberal.path);
     expect(within(metiers).getAllByRole('link')).toHaveLength(11);
   });
+
+  it("affiche le lien retour vers l'annuaire Je suis numérique", () => {
+    renderFooter(pages.accueil.path);
+    const lien = screen.getByRole('link', { name: 'Référencé sur Je suis numérique' });
+    expect(lien).toHaveAttribute('href', 'https://www.jesuisnumerique.fr');
+    expect(lien).not.toHaveAttribute('rel', expect.stringContaining('nofollow'));
+  });
 });

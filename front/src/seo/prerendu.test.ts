@@ -27,6 +27,12 @@ describe('Pages lisibles sans JavaScript', () => {
     expect(types).toEqual(['ProfessionalService', 'FAQPage']);
   });
 
+  it("met le lien retour vers l'annuaire Je suis numérique dans le pied de chaque page", () => {
+    for (const page of liste) {
+      expect(page.contenu).toContain('<a href="https://www.jesuisnumerique.fr">Référencé sur Je suis numérique</a>');
+    }
+  });
+
   it('donne un fil d’Ariane aux autres pages', () => {
     const propos = liste.find((p) => p.chemin === pages.aPropos.path)!;
     expect(propos.jsonLd.some((j) => (j as { '@type': string })['@type'] === 'BreadcrumbList')).toBe(true);
